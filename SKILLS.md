@@ -45,6 +45,7 @@ This skill covers:
 ## Discovery Notes
 
 - published installable skill payloads live under `skills/`
+- the root `plugin.json` makes this repository an [Agent Plugins](https://agent-plugins.org/) v1.1.0 plugin, so compatible clients load the same `skills/` directory
 - `docs/skills/README.md` remains the repository-owned skill index
 - the repository does not ship duplicate skill payloads under `docs/skills/`
 

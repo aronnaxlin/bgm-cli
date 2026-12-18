@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "bgm-cli",
+  "displayName": "bgm-cli",
+  "description": "Command-line client for Bangumi.",
+  "author": {
+    "name": "aronnaxlin"
+  },
+  "homepage": "https://github.com/aronnaxlin/bgm-cli#readme",
+  "repository": "https://github.com/aronnaxlin/bgm-cli",
+  "license": "AGPL-3.0-only",
+  "keywords": [
+    "bangumi",
+    "bgm",
+    "cli"
+  ]
+}

@@ -8,6 +8,8 @@ The structure follows the standard Vercel / Agent Skills repository format:
 
 - `skills/<skill-name>/SKILL.md`
 
+The root `plugin.json` also packages this directory as an [Agent Plugins](https://agent-plugins.org/) v1.1.0 plugin for compatible clients.
+
 Repository-local indexes and authoring notes live under `docs/skills/`.
 
 The published npm package also ships this directory, and `bgm --skill [operate|develop] [reference]` prints these files verbatim, so an agent can read the current skill from the installed CLI without copying or linking anything.

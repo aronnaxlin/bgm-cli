@@ -23,7 +23,8 @@
   },
   "files": [
     "src",
-    "skills"
+    "skills",
+    "plugin.json"
   ],
   "publishConfig": {
     "access": "public"
